@@ -1,6 +1,6 @@
 # 🚗 Vehicle Service API
 
-A robust, production-ready **Spring Boot REST API** designed for managing a comprehensive vehicle catalog. It features full CRUD operations, a dynamic multi-parameter search engine with built-in pagination, database persistence backed by PostgreSQL, and seamless containerization via Docker and Docker Compose.
+**Spring Boot REST API** designed for managing a comprehensive vehicle catalog. It features full CRUD operations, a dynamic multi-parameter search engine with built-in pagination, database persistence backed by PostgreSQL, and seamless containerization via Docker and Docker Compose.
 
 ---
 
